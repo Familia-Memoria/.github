@@ -46,7 +46,3 @@ Le produit n'est pas encore disponible publiquement, mais tu peux :
 ---
 
 *« Les récits qui rassemblent. »*
-
-[![Landing page](https://img.shields.io/badge/familiamemoria.app-1C3D2E?style=for-the-badge&logo=safari&logoColor=white)](https://familiamemoria.app)
-
-</div>
